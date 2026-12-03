@@ -62,7 +62,7 @@ int main(void) {
     } else if (tab[deuxieme] == 0 || tab[i] <= tab[deuxieme]) {
       troisieme = deuxieme;
       deuxieme = i;
-    } else if (tab[premier] == 0 || tab[i] <= tab[troisieme]) {
+    } else if (tab[troisieme] == 0 || tab[i] <= tab[troisieme]) {
       troisieme = i;
     }
   }
